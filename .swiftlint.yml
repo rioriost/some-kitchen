@@ -1,0 +1,39 @@
+included:
+  - SomeKitchen
+  - SomeKitchenTests
+  - SomeKitchenUITests
+
+disabled_rules:
+  - trailing_comma
+  - todo
+  - opening_brace
+  - identifier_name
+  - nesting
+
+opt_in_rules:
+  - empty_count
+  - explicit_init
+  - fatal_error_message
+  - first_where
+  - modifier_order
+  - redundant_nil_coalescing
+
+line_length:
+  warning: 140
+  error: 180
+
+type_body_length:
+  warning: 450
+  error: 700
+
+file_length:
+  warning: 700
+  error: 1100
+
+function_body_length:
+  warning: 80
+  error: 140
+
+cyclomatic_complexity:
+  warning: 16
+  error: 24

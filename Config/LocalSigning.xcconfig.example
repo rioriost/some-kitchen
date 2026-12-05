@@ -1,0 +1,6 @@
+// Copy this file to Config/LocalSigning.xcconfig (gitignored) for real-device / TestFlight signing.
+// Keychain Apple Development / Apple Distribution identities will be picked up automatically by Xcode.
+
+DEVELOPMENT_TEAM = YOUR_APPLE_TEAM_ID
+PRODUCT_BUNDLE_IDENTIFIER = jp.nishigata.somekitchen
+CODE_SIGN_STYLE = Automatic

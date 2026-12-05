@@ -1,0 +1,5 @@
+// Shared Xcode build configuration.
+// Copy Config/LocalSigning.xcconfig.example to Config/LocalSigning.xcconfig (gitignored)
+// to inject your Apple Developer Team ID and custom Bundle ID without committing credentials.
+
+#include? "LocalSigning.xcconfig"

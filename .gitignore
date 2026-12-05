@@ -1,0 +1,21 @@
+# Xcode / macOS
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+.build/
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+SomeKitchen.xcodeproj/
+
+# Local signing & developer secrets (NEVER commit)
+Config/LocalSigning.xcconfig
+*.p12
+*.mobileprovision
+*.cer
+
+# Test artifacts & screenshots
+TestResults/
+*.xcresult
+/tmp/
